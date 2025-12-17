@@ -1,0 +1,91 @@
+<jasperReport name= "SampleReport" pageWidth="595" pageHeight="842" columnWidth= "555">
+	<parameter name= "ReportTitle" class="java.lang.String" />
+	<field name="id" class="java.lang.Long" />
+	<field name="fullName" class="java.lang.String" />
+	<field name="email" class="java.lang.String" />
+	<field name="phone" class="java.lang.String" />
+	<field name="role" class="java.lang.String" />
+	<field name="createdAt" class="java.time.LocalDateTime" />
+	
+	<columnHeader >
+		<band height="50">
+			<staticText>
+				<reportElement x="0" y="0" width="80" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID]]></text>
+			</staticText>
+			
+			<staticText>
+				<reportElement x="30" y="0" width="200" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Name]]></text>
+			</staticText>
+			
+			<staticText>
+				<reportElement x="130" y="0" width="200" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Email]]></text>
+			</staticText>
+			
+			<staticText>
+				<reportElement x="250" y="0" width="200" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Phone]]></text>
+			</staticText>
+			
+			<staticText>
+				<reportElement x="330" y="0" width="200" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Role]]></text>
+			</staticText>
+			
+			<staticText>
+				<reportElement x="430" y="0" width="200" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Registration]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20">
+			<textField>
+				<reportElement x="0" y="0" width="200" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+			</textField>	
+			
+			<textField>
+				<reportElement x="30" y="0" width="200" height="20" />
+				<textFieldExpression><![CDATA[$F{fullName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="130" y="0" width="200" height="20" />
+				<textFieldExpression><![CDATA[$F{email}]]></textFieldExpression>
+			</textField>
+				<textField>
+				<reportElement x="250" y="0" width="200" height="20" />
+				<textFieldExpression><![CDATA[$F{phone}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="330" y="0" width="2000" height="20" />
+				<textFieldExpression><![CDATA[$F{role}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="420" y="0" width="200" height="20" />
+				<textFieldExpression><![CDATA[$F{createdAt}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>

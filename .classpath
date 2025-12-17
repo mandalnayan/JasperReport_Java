@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/woodstox-core-6.5.1.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/stax2-api-4.2.1.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/openpdf-1.3.32.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/jfreechart-1.0.19.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/jcommon-1.0.23.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/jasperreports-6.21.3.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/jackson-dataformat-xml-2.15.3.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/jackson-databind-2.15.3.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/jackson-core-2.15.3.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/jackson-annotations-2.15.3.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/groovy-2.4.3.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/ecj-3.21.0.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/commons-logging-1.1.1.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/commons-digester-2.1.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/commons-collections4-4.2.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/commons-collections-3.2.2.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/JasperReport/commons-beanutils-1.9.4.jar"/>
+	<classpathentry kind="lib" path="/home/iispl/Documents/zar/MYSQL/mysql-connector-j-8.3.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

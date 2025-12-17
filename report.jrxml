@@ -1,0 +1,25 @@
+<jasperReport name= "SampleReport" pageWidth="595" pageHeight="842" columnWidth= "555">
+	<parameter name= "ReportTitle" class="java.lang.String" />
+	<field name="name" class="java.lang.String" />
+	<field name="country" class="java.lang.String" />
+	<title>
+		<band height="50">
+			<staticText>
+				<reportElement x="0" y="0" width="200" height="20" />
+				<text><![CDATA[Customer Report]]></text>
+			</staticText>
+		</band>
+	</title>
+	<detail>
+		<band height="20">
+			<textField>
+				<reportElement x="0" y="0" width="200" height="20" />
+				<textFieldExpression><![CDATA[$F{name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="210" y="0" width="200" height="20" />
+				<textFieldExpression><![CDATA[$F{country}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>
