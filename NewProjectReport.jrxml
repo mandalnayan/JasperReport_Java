@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Invoice_A4" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="6622e789-224e-492d-b8ef-463add328175">
+	
+	<parameter name = "customerName" class = "java.lang.String"/>
+	<field name="name" class="java.lang.String"/>
+	<field name="address" class="java.lang.String"/>
+	<field name="relationshipNumber" class="java.lang.String"/>
+	<field name="billNumber" class="java.lang.String"/>
+	<field name="billDate" class="java.lang.String"/>
+	<field name="billPeriod" class="java.lang.String"/>
+	<field name="payByDate" class="java.lang.String"/>
+	<field name="alternateMobile" class="java.lang.String"/>
+	<title>
+		<band height="78">
+			<staticText>
+				<reportElement mode="Opaque" x="0" y="0" width="553" height="66" forecolor="#FFFFFF" backcolor="#F51F1B" uuid="8000d750-8880-4f88-b5ec-b55bafc02adc"/>
+				<box leftPadding="15"/>
+				<textElement verticalAlignment="Middle">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FIXEDLINE AND BROADBAND SERVICES]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="10" y="50" width="360" height="16" forecolor="#FFFFFF" uuid="49e6a9e1-4461-4d26-b62a-4ad22957668c"/>
+				<textElement>
+					<font size="11" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Original copy for recipient - Tax invoice]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="44"/>
+	</columnHeader>
+	<detail>
+		<band height="220">
+			<textField>
+				<reportElement x="434" y="8" width="110" height="15" uuid="3af4f331-0f6a-4b8f-85dc-544809cb6e8a"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{relationshipNumber}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="434" y="23" width="110" height="15" uuid="17720276-4a00-4bde-9d85-93453238ea64"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{billNumber}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="434" y="38" width="110" height="15" uuid="01edbb76-3a32-495e-bffe-2a968a763907"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{billDate}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="434" y="53" width="110" height="15" uuid="a5449939-f870-4db6-b70e-c70cb69e5fbb"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{billPeriod}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="434" y="68" width="110" height="15" uuid="784a7ad7-2a4e-4bde-9394-fc99901f54c4"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{payByDate}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="434" y="83" width="110" height="15" uuid="d93433fc-e305-407e-839d-a6a0f09f5da9"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{alternateMobile}]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="0" y="0" width="250" height="100" uuid="1da85029-7c40-4f54-a7b4-9e525205087d"/>
+			</rectangle>
+			<textField>
+				<reportElement x="19" y="40" width="100" height="30" uuid="5fb20bf1-a8b0-40f2-91f7-07190ab3273b"/>
+				<textFieldExpression><![CDATA[$F{address}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="19" y="1" width="100" height="30" uuid="6dfa016b-1771-4af5-a447-dd7dea9e1467"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+			
+			<textFieldExpression><![CDATA[$P{customerName}]]></textFieldExpression>
+			
+			</textField>
+			<staticText>
+				<reportElement x="290" y="2" width="120" height="100" uuid="9373a7d9-9636-4b67-b1ee-218116d51ed1"/>
+				<text><![CDATA[
+Relationship number
+Bill number
+Bill date
+Bill period
+Pay by date
+Alternate mobile
+]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement mode="Transparent" x="260" y="0" width="293" height="102" uuid="9da8f26e-6603-4643-8aad-dc62afa29a8d"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="1" y="126" width="553" height="30" uuid="0c0af5d3-56f2-4c4a-b785-afb52c7d5afa"/>
+				<text><![CDATA[
+Email ID: pariagrawal678@gmail.com | To update your email ID, SMS UPDATEEMAILFL <your email ID> <STD code + Fixedline no.>
+]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="40">
+			<line>
+				<reportElement x="0" y="5" width="555" height="1" uuid="33b1600b-5467-411c-b149-a8d84462fe7d"/>
+			</line>
+			<staticText>
+				<reportElement x="0" y="10" width="555" height="20" uuid="546b2522-6617-4c5a-9382-7294e86394b1"/>
+				<textElement textAlignment="Center">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Thank you for choosing Bharti Airtel Limited]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>

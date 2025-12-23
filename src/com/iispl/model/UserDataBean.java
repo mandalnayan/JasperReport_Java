@@ -29,6 +29,10 @@ public class UserDataBean {
 
     public UserDataBean() {
     }
+    
+    public UserDataBean(String name) {
+     this.fullName = name;
+    }
 
 	public UserDataBean(Long id, String name, String email, String phone, String role, String status,
 			Timestamp createdAt, Timestamp updatedAt) {

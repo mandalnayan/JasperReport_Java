@@ -22,11 +22,13 @@ public class ReportGenerator {
 		
 		try {
 			DataBeanList dataBeanList = new DataBeanList();
-//			Load data
-			ArrayList<UserDataBean> dataList = dataBeanList.getUserDataBeanList();
+//			Load data		
+			ArrayList<UserDataBean> dataList = new ArrayList<>();
+			String user_name = "Mohan Mandal";
+			dataList.add(new UserDataBean(user_name));
 			
 //			Load style (means format of pdf)
-			JasperReport jasperReport = JasperCompileManager.compileReport("registeredUserReport.jrxml");
+			JasperReport jasperReport = JasperCompileManager.compileReport("NewProjectReport.jrxml");
 			
 			JRBeanCollectionDataSource dataSource = new JRBeanCollectionDataSource(dataList);
 			
@@ -35,7 +37,7 @@ public class ReportGenerator {
 			
 			JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameters, dataSource);
 			
-			JasperExportManager.exportReportToPdfFile(jasperPrint, "UserReport.pdf");
+			JasperExportManager.exportReportToPdfFile(jasperPrint, user_name + "_Report.pdf");
 			System.out.println("Report GenerationSuccessful!");
 		}
 		

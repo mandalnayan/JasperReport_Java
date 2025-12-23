@@ -23,9 +23,6 @@ public class ReportGeneratorWithDB {
 		// TODO Auto-generated method stub
 		
 		try {
-			DataBeanList dataBeanList = new DataBeanList();
-//			Load data
-			ArrayList<UserDataBean> dataList = dataBeanList.getUserDataBeanList();
 			
 //			Load style (means format of pdf)
 			JasperReport jasperReport = JasperCompileManager.compileReport("jasper_report_templateDB.jrxml");

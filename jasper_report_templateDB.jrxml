@@ -29,7 +29,13 @@
 				</textElement>
 				<text><![CDATA[ID]]></text>
 			</staticText>
-			
+				<staticText>
+				<reportElement x="330" y="0" width="200" height="20" />
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Role]]></text>
+			</staticText>
 			<staticText>
 				<reportElement x="30" y="0" width="200" height="20" />
 				<textElement textAlignment="Center" verticalAlignment="Middle">
@@ -54,13 +60,7 @@
 				<text><![CDATA[Phone]]></text>
 			</staticText>
 			
-			<staticText>
-				<reportElement x="330" y="0" width="200" height="20" />
-				<textElement textAlignment="Center" verticalAlignment="Middle">
-					<font isBold="true"/>
-				</textElement>
-				<text><![CDATA[Role]]></text>
-			</staticText>
+		
 			
 			<staticText>
 				<reportElement x="430" y="0" width="200" height="20" />
